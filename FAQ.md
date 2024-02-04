@@ -20,8 +20,7 @@ How do I get more help?
 
 Are there binary downloads?
 
-* Yes, at https://bintray.com/lincityng/LinCity-NG
-
+* No
 I get a white screen when I open LinCity-NG
 
 *  Try switching from OpenGL mode to SDL, or running in windowed mode
