@@ -20,7 +20,7 @@ How do I get more help?
 
 Are there binary downloads?
 
-* No
+* No (see this [issue](https://github.com/lincity-ng/lincity-ng/issues/96))
 
 I get a white screen when I open LinCity-NG
 
